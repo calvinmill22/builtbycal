@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4654 >>
+stream
+BT /F2 21 Tf 1 0 0 1 54 748 Tm (CALVIN MILLER) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 722 Tm (BUSINESS SYSTEMS | SOFTWARE DEVELOPMENT | LINUX INFRASTRUCTURE) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 703 Tm (Harrisburg area, PA | calvin@builtbycal.com | https://builtbycal.com |) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 690 Tm (https://github.com/calvinmill22) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 671 Tm (SUMMARY) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 651 Tm (Technical systems builder and operations professional designing database-backed) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 638 Tm (business applications and administering Linux infrastructure. Converts operational pain) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 625 Tm (points into requirements, relational models, scanning interfaces, deployed services,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 612 Tm (testing, reporting and user support.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 593 Tm (TECHNICAL STRENGTHS) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 573 Tm (Python; FastAPI/Uvicorn; SQLite; SQLAlchemy; SQL fundamentals; JWT roles; QR/barcode) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 560 Tm (scanning; Linux; Ubuntu Server; Raspberry Pi; Proxmox; systemd; SSH; Tailscale;) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 547 Tm (requirements discovery; acceptance testing; defect reproduction; asset reconciliation;) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 534 Tm (SOPs and reporting.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 515 Tm (PROJECTS) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 495 Tm (RoadBoxOS/Inventory MVP, independent 2025-present: Inventory families and serialized) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 482 Tm (assets, kits, show deployment, scanning, checkouts/returns, replenishment/billing, PDF) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 469 Tm (exports and bug reporting; iterations through v0.23.4.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 456 Tm (AtomicOS, workplace 2026: FastAPI, Uvicorn, SQLite WAL, SQLAlchemy, JWT, Wi-Fi AP/DHCP,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 443 Tm (Raspberry Pi/systemd, scanner integration, authentication, inventory and activity logs.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 430 Tm (Artemis, independent 2026: Proxmox/Ubuntu VM, GPU passthrough/RTX 3060/NVIDIA/CUDA,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 417 Tm (Ollama Qwen3 8B, service management, hardware/uptime investigation, voice and lighting) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 404 Tm (prototypes.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 391 Tm (Starloomer Mini Games CORE, independent 2026: Four interconnected Python/FastAPI and) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 378 Tm (SQLite WAL game prototypes with crew XP/equipment, shared resources and station) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 365 Tm (metrics. Junk Run combines choice-based salvage with live-broadcast station repair) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 352 Tm (projects; Engineering Panic uses 2-4-player distributed technical-jargon console) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 339 Tm (puzzles; Signal Sweep reveals mission locations; Space Ace is a real-time JavaScript) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 326 Tm (Canvas arcade. Browser-adapted previews published; original persistent backend remains) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 313 Tm (private.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 300 Tm (CalFlix, independent 2026: Linux Mint/Jellyfin/Tailscale, storage management, remote) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 287 Tm (access and support for 10+ users.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 274 Tm (Pantry Tracker: Household inventory prototype and workflow demonstration.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 255 Tm (EXPERIENCE) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 235 Tm (ATOMIC Design - Road Support Coordinator, 2026-present: Seven road-technician kits,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 222 Tm (approx. $250,000 in serialized assets, software-assisted workflows, readiness,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 209 Tm (resupply, reconciliation, exception reporting, and approximately $17,000 tool plus) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 196 Tm ($25,000 merchandise return value identified/recovered in first eight months.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 183 Tm (3D Makers Warehouse - Co-Founder, 2020-present: 3D-printed functional prototypes,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 170 Tm (repeatable fabrication, materials/reliability/process tuning.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 157 Tm (ATOMIC Design - Scenic Technician / Project Integration, 2018-2026: Field/shop) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 144 Tm (technical system integration and cross-team troubleshooting.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 131 Tm (Cirque du Soleil - Assistant Head Carpenter / Head Special FX, 2022-2023.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 118 Tm (Mojo Barriers North America - Lead U.S. Technician, 2014-2017.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 36 Tm (Calvin Miller | builtbycal.com | 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 984 >>
+stream
+BT /F2 11 Tf 1 0 0 1 54 748 Tm (EDUCATION) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 728 Tm (Central York High School, Diploma, 2012. Penn State York, undergraduate) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 715 Tm (general-education coursework.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 696 Tm (SELECTED RECENT TECHNICAL WORK) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 676 Tm (Implemented and verified owner-scoped SQLite memory persistence and an authenticated) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 663 Tm (voice-service API; organized staged integration work in GitHub.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 650 Tm (Configured a Caddy reverse proxy on a Windows household gateway with reserved LAN) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 637 Tm (addressing; validated client access.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 624 Tm (Seeking fully remote US technical opportunities; available for occasional) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 611 Tm (project-related travel.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 36 Tm (Calvin Miller | builtbycal.com | 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000000264 00000 n 
+0000000400 00000 n 
+0000005105 00000 n 
+0000005241 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6275
+%%EOF

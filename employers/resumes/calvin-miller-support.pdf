@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3539 >>
+stream
+BT /F2 21 Tf 1 0 0 1 54 748 Tm (CALVIN MILLER) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 722 Tm (Technical Support | Software Troubleshooting | Linux) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 703 Tm (Harrisburg area, Pennsylvania | calvin@builtbycal.com | builtbycal.com |) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 690 Tm (github.com/calvinmill22) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 671 Tm (PROFESSIONAL PROFILE) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 651 Tm (Diagnose application, network and infrastructure issues; reproduce defects, document) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 638 Tm (findings and support users through resolution.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 619 Tm (TECHNICAL STRENGTHS) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 599 Tm (Linux, SSH, systemd, service logs, REST APIs, SQL, browser workflows, Tailscale, Caddy,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 586 Tm (DHCP, issue reproduction, user onboarding) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 567 Tm (SELECTED PROJECTS) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 547 Tm (- CalFlix - Operate a private Linux/Jellyfin service for 10+ users; troubleshoot) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 534 Tm (access, onboarding and client issues. Configured a Windows household gateway using) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 521 Tm (Caddy and a reserved LAN IP; validated client connectivity.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 508 Tm (- Artemis - Diagnosed firmware and GPU passthrough problems, service authentication and) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 495 Tm (endpoint availability; verified behavior with service checks and resource monitoring.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 482 Tm (- RoadBoxOS - Built and tested barcode workflows, searchable asset records, PDF) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 469 Tm (reporting and in-app defect reporting; iterated on field feedback.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 450 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 430 Tm (ATOMIC Design - Road Support Coordinator | 2026-Present) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 417 Tm (- Coordinate readiness and reconciliation across seven road-technician kits and) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 404 Tm (approximately $250,000 in serialized equipment; investigate discrepancies, document) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 391 Tm (exceptions and coordinate purchasing support. Identified or recovered approximately) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 378 Tm ($17,000 in tools and $25,000 in merchandise-return value in the first eight months.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 359 Tm (ATOMIC Design - Scenic Technician / Project Integration | 2018-2026) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 346 Tm (- Integrated technical systems and coordinated shop-to-field execution; resolved) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 333 Tm (installation and equipment issues under fixed deadlines.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 314 Tm (3D Makers Warehouse - Co-Founder | 2020-Present) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 301 Tm (- Translate customer requirements into prototypes and repeatable additive-manufacturing) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 288 Tm (workflows.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 269 Tm (Cirque du Soleil - Assistant Head Carpenter / Head Special FX | 2022-2023) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 256 Tm (- Coordinated technical show readiness, crew work and time-sensitive troubleshooting.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 237 Tm (EDUCATION) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 217 Tm (Central York High School - Diploma, 2012; Penn State York - Undergraduate) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 204 Tm (general-education coursework.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 36 Tm (Calvin Miller | builtbycal.com | 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000183 00000 n 
+0000000258 00000 n 
+0000000394 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3984
+%%EOF

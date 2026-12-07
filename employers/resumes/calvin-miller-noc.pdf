@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4433 >>
+stream
+BT /F2 21 Tf 1 0 0 1 54 748 Tm (CALVIN MILLER) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 722 Tm (NETWORK OPERATIONS CENTER TECHNICIAN | LINUX & INFRASTRUCTURE) Tj ET
+BT /F2 12 Tf 1 0 0 1 54 703 Tm (SUPPORT) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 684 Tm (Harrisburg area, PA | calvin@builtbycal.com | https://builtbycal.com |) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 671 Tm (https://github.com/calvinmill22) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 652 Tm (PROFESSIONAL PROFILE) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 632 Tm (Hands-on Linux and infrastructure support practitioner deploying and maintaining) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 619 Tm (servers, virtual machines, networked applications and remote-access services. Uses SSH,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 606 Tm (systemd, service-status checks, logs and utilization data to troubleshoot. Background) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 593 Tm (in incident triage, user support, process documentation and cross-team escalation.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 574 Tm (SKILLS) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 554 Tm (Systems: Ubuntu Server; Linux Mint; Proxmox VE; Windows; Raspberry Pi; SSH; systemd.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 541 Tm (Networking: LAN/Wi-Fi; IP subnets; DHCP; local access points; mDNS; Tailscale VPN;) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 528 Tm (MagicDNS.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 515 Tm (Diagnostics: uptime and service checks; CPU/RAM/disk/GPU monitoring; Linux logs; shell;) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 502 Tm (Python; SQLite/SQL.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 489 Tm (Operations: incident triage; user onboarding; documentation; process improvement.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 470 Tm (PROJECTS) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 450 Tm (Artemis \(2026\): Proxmox + Ubuntu VM, NVIDIA RTX 3060 passthrough, drivers, Ollama;) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 437 Tm (diagnosed startup/reboot issues, systemd voice services, performance and uptime.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 424 Tm (AtomicOS \(2026\): Workplace Raspberry Pi/FastAPI/SQLite inventory service with dedicated) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 411 Tm (Wi-Fi AP, DHCP subnet, systemd, authenticated scanner workflows and transaction) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 398 Tm (support.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 385 Tm (CalFlix \(2026\): Linux Mint/Jellyfin/Tailscale service; external storage, account) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 372 Tm (provisioning and remote troubleshooting for 10+ users.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 353 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 333 Tm (ATOMIC Design - Road Support Coordinator, 2026-present: Coordinate seven technician) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 320 Tm (tool kits and approx. $250,000 serialized asset scope; investigate discrepancies,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 307 Tm (support operations and purchasing; identified/recovered approx. $42,000 in tools/return) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 294 Tm (value in first eight months.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 281 Tm (ATOMIC Design - Scenic Technician / Project Integration, 2018-2026: Troubleshot) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 268 Tm (multi-team technical installations, coordinating shop and field work.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 255 Tm (Additional: 3D Makers Warehouse Co-Founder, 2020-present; Cirque du Soleil Assistant) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 242 Tm (Head Carpenter/Head Special FX, 2022-2023; Mojo Barriers North America Lead U.S.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 229 Tm (Technician, 2014-2017.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 210 Tm (EDUCATION) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 190 Tm (Central York High School, Diploma, 2012. Penn State York, undergraduate) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 177 Tm (general-education coursework.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54 158 Tm (SELECTED RECENT TECHNICAL WORK) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 138 Tm (Implemented and verified owner-scoped SQLite memory persistence and an authenticated) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 125 Tm (voice-service API; organized staged integration work in GitHub.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 112 Tm (Configured a Caddy reverse proxy on a Windows household gateway with reserved LAN) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 99 Tm (addressing; validated client access.) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 86 Tm (Seeking fully remote US technical opportunities; available for occasional) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 54 73 Tm (project-related travel.) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 36 Tm (Calvin Miller | builtbycal.com | 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000183 00000 n 
+0000000258 00000 n 
+0000000394 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4878
+%%EOF
