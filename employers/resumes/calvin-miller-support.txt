@@ -1,0 +1,30 @@
+CALVIN MILLER
+Technical Support | Software Troubleshooting | Linux
+Harrisburg area, Pennsylvania | calvin@builtbycal.com | builtbycal.com | github.com/calvinmill22
+
+PROFESSIONAL PROFILE
+Diagnose application, network and infrastructure issues; reproduce defects, document findings and support users through resolution.
+
+TECHNICAL STRENGTHS
+Linux, SSH, systemd, service logs, REST APIs, SQL, browser workflows, Tailscale, Caddy, DHCP, issue reproduction, user onboarding
+
+SELECTED PROJECTS
+- CalFlix — Operate a private Linux/Jellyfin service for 10+ users; troubleshoot access, onboarding and client issues. Configured a Windows household gateway using Caddy and a reserved LAN IP; validated client connectivity.
+- Artemis — Diagnosed firmware and GPU passthrough problems, service authentication and endpoint availability; verified behavior with service checks and resource monitoring.
+- RoadBoxOS — Built and tested barcode workflows, searchable asset records, PDF reporting and in-app defect reporting; iterated on field feedback.
+
+PROFESSIONAL EXPERIENCE
+ATOMIC Design — Road Support Coordinator | 2026–Present
+- Coordinate readiness and reconciliation across seven road-technician kits and approximately $250,000 in serialized equipment; investigate discrepancies, document exceptions and coordinate purchasing support. Identified or recovered approximately $17,000 in tools and $25,000 in merchandise-return value in the first eight months.
+
+ATOMIC Design — Scenic Technician / Project Integration | 2018–2026
+- Integrated technical systems and coordinated shop-to-field execution; resolved installation and equipment issues under fixed deadlines.
+
+3D Makers Warehouse — Co-Founder | 2020–Present
+- Translate customer requirements into prototypes and repeatable additive-manufacturing workflows.
+
+Cirque du Soleil — Assistant Head Carpenter / Head Special FX | 2022–2023
+- Coordinated technical show readiness, crew work and time-sensitive troubleshooting.
+
+EDUCATION
+Central York High School — Diploma, 2012; Penn State York — Undergraduate general-education coursework.

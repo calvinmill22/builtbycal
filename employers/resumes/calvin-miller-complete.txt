@@ -3,7 +3,7 @@ COMPREHENSIVE CAREER AND SKILLS RECORD
 Harrisburg area, PA | calvin@builtbycal.com | builtbycal.com | github.com/calvinmill22
 
 SUMMARY
-Multi-disciplinary technical operations professional and self-taught systems builder with 15+ years in technical production and hands-on systems, plus independent software, Linux infrastructure, automation and prototyping work. Bridges physical equipment, software, people and operations. Experienced with ambiguous problems, deadline-driven delivery and real-world troubleshooting.
+Multi-disciplinary technical operations professional and technical systems builder with 15+ years in technical production and hands-on systems, plus independent software, Linux infrastructure, automation and prototyping work. Bridges physical equipment, software, people and operations. Experienced with ambiguous problems, deadline-driven delivery and real-world troubleshooting.
 
 SOFTWARE AND DATA
 Python; JavaScript; HTML; CSS; FastAPI; Uvicorn; SQLite; SQLAlchemy; SQL fundamentals; relational data modeling; REST-oriented web services; JWT roles; inventory/asset tracking; CRUD interfaces; barcode and QR workflows; reports/PDF exports; application testing and bug documentation; AI-assisted development.
@@ -42,3 +42,8 @@ OPPORTUNITIES
 Infrastructure operations; NOC; business systems; technical integration; implementation; internal tools; technical operations; additive manufacturing; field engineering; aerospace/advanced manufacturing. Remote roles preferred; open to exceptional opportunities across the Mid-Atlantic and beyond.
 
 
+
+SELECTED RECENT TECHNICAL WORK
+Implemented and verified owner-scoped SQLite memory persistence and an authenticated voice-service API; organized staged integration work in GitHub. 
+Configured a Caddy reverse proxy on a Windows household gateway with reserved LAN addressing; validated client access. 
+Seeking fully remote US technical opportunities; available for occasional project-related travel.

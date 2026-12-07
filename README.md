@@ -21,3 +21,7 @@ The portfolio includes RoadBoxOS / AtomicOS, Artemis, CalFlix, Watchtower, and P
 ## Deployment model
 
 The site is static and hosted on GitHub Pages. CalFlix service reports are published as read-only JSON files by the private automation bridge.
+
+## Recruiter-facing portfolio maintenance
+
+Keep existing public URLs stable. Update both HTML and ATS text versions of resumes. Use print-friendly resume views to export PDFs. Public examples must use sanitized data, not employer records or private network details. Submit sitemap.xml to Google Search Console and Bing Webmaster Tools after verifying domain ownership. Optional analytics: choose a cookieless aggregate provider, verify its privacy policy, update the site's privacy disclosure and avoid identifying individual visitors. No analytics provider has been activated.
