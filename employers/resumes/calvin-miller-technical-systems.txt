@@ -3,7 +3,7 @@ BUSINESS SYSTEMS | SOFTWARE DEVELOPMENT | LINUX INFRASTRUCTURE
 Harrisburg area, PA | calvin@builtbycal.com | https://builtbycal.com | https://github.com/calvinmill22
 
 SUMMARY
-Self-taught systems builder and operations professional designing database-backed business applications and administering Linux infrastructure. Converts operational pain points into requirements, relational models, scanning interfaces, deployed services, testing, reporting and user support.
+Technical systems builder and operations professional designing database-backed business applications and administering Linux infrastructure. Converts operational pain points into requirements, relational models, scanning interfaces, deployed services, testing, reporting and user support.
 
 TECHNICAL STRENGTHS
 Python; FastAPI/Uvicorn; SQLite; SQLAlchemy; SQL fundamentals; JWT roles; QR/barcode scanning; Linux; Ubuntu Server; Raspberry Pi; Proxmox; systemd; SSH; Tailscale; requirements discovery; acceptance testing; defect reproduction; asset reconciliation; SOPs and reporting.
@@ -25,3 +25,8 @@ Mojo Barriers North America — Lead U.S. Technician, 2014-2017.
 
 EDUCATION
 Central York High School, Diploma, 2012. Penn State York, undergraduate general-education coursework.
+
+SELECTED RECENT TECHNICAL WORK
+Implemented and verified owner-scoped SQLite memory persistence and an authenticated voice-service API; organized staged integration work in GitHub. 
+Configured a Caddy reverse proxy on a Windows household gateway with reserved LAN addressing; validated client access. 
+Seeking fully remote US technical opportunities; available for occasional project-related travel.

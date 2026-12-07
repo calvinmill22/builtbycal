@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://builtbycal.com/</loc></url>
+<url><loc>https://builtbycal.com/employers/</loc></url>
+<url><loc>https://builtbycal.com/employers/journey.html</loc></url>
+<url><loc>https://builtbycal.com/employers/skills.html</loc></url>
+<url><loc>https://builtbycal.com/employers/changelog.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/noc.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/technical-systems.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/complete.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/support.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/implementation.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/program.html</loc></url>
+<url><loc>https://builtbycal.com/employers/resumes/integration.html</loc></url>
 <url><loc>https://builtbycal.com/projects/roadboxos.html</loc></url>
 <url><loc>https://builtbycal.com/projects/artemis.html</loc></url>
 <url><loc>https://builtbycal.com/projects/calflix.html</loc></url>
 <url><loc>https://builtbycal.com/projects/watchtower.html</loc></url>
 <url><loc>https://builtbycal.com/projects/pantry.html</loc></url>
+<url><loc>https://builtbycal.com/projects/starloomer-games.html</loc></url>
+<url><loc>https://builtbycal.com/starloomer/</loc></url>
+<url><loc>https://builtbycal.com/uav/</loc></url>
+<url><loc>https://builtbycal.com/contact/</loc></url>
+<url><loc>https://builtbycal.com/roadboxos/</loc></url>
 </urlset>

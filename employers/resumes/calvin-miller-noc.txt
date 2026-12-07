@@ -23,3 +23,8 @@ Additional: 3D Makers Warehouse Co-Founder, 2020-present; Cirque du Soleil Assis
 
 EDUCATION
 Central York High School, Diploma, 2012. Penn State York, undergraduate general-education coursework.
+
+SELECTED RECENT TECHNICAL WORK
+Implemented and verified owner-scoped SQLite memory persistence and an authenticated voice-service API; organized staged integration work in GitHub. 
+Configured a Caddy reverse proxy on a Windows household gateway with reserved LAN addressing; validated client access. 
+Seeking fully remote US technical opportunities; available for occasional project-related travel.
