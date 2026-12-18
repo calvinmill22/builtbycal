@@ -247,9 +247,9 @@ function draw(){
  if(!model){ctx.fillStyle="#98aabb";ctx.font="14px system-ui";ctx.textAlign="center";ctx.fillText("Adjust the rail settings to preview a model.",w/2,h/2);return}
  let meshes=model.preview.map((m,i)=>exploded&&!m.name.includes("rail")?m.transformed(0,0,15+((i%3)*2)):m);
  let a=viewMode==="3d"?angle:0,t=viewMode==="top"?0:viewMode==="bottom"?Math.PI:tilt,co=Math.cos(a),si=Math.sin(a),ct=Math.cos(t),st=Math.sin(t);
- const rot=v=>{let x=v[0],y=v[1],z=v[2];let xx=x*co-y*si,yy=x*si+y*co;return [xx,yy*ct-z*st,yy*st+z*ct]};
+ const rot=v=>{let x=v[0],y=v[1],z=v[2];let xx=x*co-y*si,yy=x*si+y*co;return [xx,-yy*ct-z*st,-yy*st+z*ct]};
  let transformed=[];let lo=[Infinity,Infinity],hi=[-Infinity,-Infinity];
- for(let m of meshes)for(let tri of m.tris){let v=tri.map(rot);v.forEach(x=>{for(let i=0;i<2;i++){lo[i]=Math.min(lo[i],x[i]);hi[i]=Math.max(hi[i],x[i])}});let normal=cross(sub(v[1],v[0]),sub(v[2],v[0])),len=Math.hypot(...normal);if(normal[2]<-1e-7)continue;let light=clamp(.60+.45*(normal[2]*.75-normal[1]*.5+normal[0]*.25)/len,.4,1.2);transformed.push({v,depth:v.reduce((s,q)=>s+q[2],0)/3,color:shadedRGB(m.color,light)})}
+ for(let m of meshes)for(let tri of m.tris){let v=tri.map(rot);v.forEach(x=>{for(let i=0;i<2;i++){lo[i]=Math.min(lo[i],x[i]);hi[i]=Math.max(hi[i],x[i])}});let normal=cross(sub(v[1],v[0]),sub(v[2],v[0])).map(x=>-x),len=Math.hypot(...normal);if(normal[2]<-1e-7)continue;let light=clamp(.60+.45*(normal[2]*.75-normal[1]*.5+normal[0]*.25)/len,.4,1.2);transformed.push({v,depth:v.reduce((s,q)=>s+q[2],0)/3,color:shadedRGB(m.color,light)})}
  let scale=zoom*Math.min((w-60)/Math.max(1,hi[0]-lo[0]),(h-70)/Math.max(1,hi[1]-lo[1])),ox=w/2-scale*(hi[0]+lo[0])/2,oy=h/2-scale*(hi[1]+lo[1])/2;
  rasterize(transformed,w,h,Math.min(dpr,1.5),scale,ox,oy);
  ctx.fillStyle="#8ca3b6";ctx.font="11px system-ui";ctx.textAlign="left";ctx.fillText("X  "+fmt(model.L)+" mm   ·   Y  "+fmt(model.W)+" mm",12,h-15);
