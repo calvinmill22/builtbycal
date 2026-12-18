@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1219">
+<meta name="description" content="Generate printable custom socket rails, sliding clips, mixed-drive holders and Gridfinity-compatible socket organizers. Free, browser-based STL generation by Built By Cal.">
+<title>RailForge | Built By Cal</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1219;--panel:#111b26;--panel2:#172331;--border:#28384a;--text:#edf4f7;--muted:#97aab9;--mint:#75e6c3;--accent:#f5ad53;--danger:#ffbc9e;--shadow:0 12px 36px #0002}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit}button,select,input[type=number]{border:1px solid var(--border);background:#0e1721;color:var(--text);border-radius:7px}button{cursor:pointer;padding:9px 13px;font-weight:650}button:hover{border-color:var(--mint);color:var(--mint)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--mint);color:#08251f;border-color:var(--mint)}button.primary:hover{background:#b4f8e0;color:#08251f}button.selected{border-color:var(--mint);color:var(--mint);background:#17352e}input,select{width:100%;min-width:0;padding:9px 10px}input[type=checkbox]{width:17px;height:17px;accent-color:var(--mint)}label{display:block;color:var(--muted);font-size:13px;margin:0 0 6px}label.checkbox{display:flex;align-items:center;gap:8px;margin:0;color:var(--text)}h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,4vw,45px);line-height:1.13;letter-spacing:-.055em}h2{font-size:16px;letter-spacing:-.02em}h3{font-size:14px}.muted,small{color:var(--muted)}small{display:block;font-size:12px}.topbar{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding:17px max(22px,calc((100% - 1420px)/2));background:#0e1720}.brand{font-weight:850;letter-spacing:-.055em;color:var(--text);display:flex;align-items:center;gap:8px}.brand span{background:#183b32;border:1px solid #2b6c57;padding:4px 7px;border-radius:6px;color:var(--mint);font-size:13px}.topbar nav{display:flex;gap:18px;align-items:center;white-space:nowrap;font-size:13px}.shell{max-width:1420px;padding:28px 22px 55px;margin:auto}.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:23px}.intro p{max-width:670px;margin-top:7px;color:var(--muted)}.status{font-size:12px;color:#b3c3cb;display:flex;align-items:center;gap:7px;white-space:nowrap}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint)}.workspace{display:grid;grid-template-columns:345px minmax(0,1fr);gap:16px;align-items:start}.panel{background:var(--panel);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}.controls{padding:17px;display:grid;gap:17px}.section{border-top:1px solid var(--border);padding-top:15px;display:grid;gap:11px}.section:first-child{border:0;padding:0}.heading{display:flex;align-items:center;justify-content:space-between}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.options.three{grid-template-columns:repeat(3,minmax(0,1fr))}.options button{padding:8px 4px;font-size:12px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.group{background:#0d1721;border:1px solid var(--border);padding:11px;border-radius:8px;display:grid;gap:9px}.group-title{display:flex;align-items:center;gap:7px;font-weight:650;font-size:13px}.dot{height:9px;width:9px;border-radius:50%;background:var(--mint)}.dot.b{background:var(--accent)}.stage{display:grid;gap:14px;min-width:0}.viewport{overflow:hidden;position:relative}.viewer-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 16px;border-bottom:1px solid var(--border)}.viewer-head .tabs{display:flex;gap:6px}.viewer-head button{font-size:12px;padding:7px 10px}canvas{width:100%;height:420px;display:block;background:#0d1620;cursor:grab;touch-action:none;outline:none}canvas:active{cursor:grabbing}.viewer-foot{border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:10px 15px;gap:8px;color:var(--muted);font-size:12px}.viewer-foot button{font-size:12px;padding:5px 10px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);overflow:hidden}.metric{background:var(--panel);padding:14px 16px;min-width:0}.metric span{display:block;font-size:12px;color:var(--muted)}.metric strong{font-size:21px;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}.export{padding:15px 16px;display:grid;gap:13px}.export-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;border-top:1px solid var(--border)}.export-row strong{display:block;font-size:14px}.export-row button{white-space:nowrap}.exports-extra{display:flex;flex-wrap:wrap;gap:8px}.notice{padding:11px 13px;background:#302722;border:1px solid #674833;border-radius:8px;color:var(--danger);font-size:13px}.notice:empty{display:none}.info{padding:15px 16px;font-size:13px;color:var(--muted)}.info h2{color:var(--text);margin-bottom:5px}.info ul{padding-left:19px;margin:6px 0}.footer{color:var(--muted);font-size:12px;margin-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}details summary{cursor:pointer;color:var(--muted);font-size:13px;user-select:none}details[open] summary{margin-bottom:10px}.hidden{display:none!important}.error{color:#ffb5a4}.sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}@media(max-width:930px){.workspace{grid-template-columns:300px minmax(0,1fr)}.metric{padding:11px}.metric strong{font-size:17px}canvas{height:350px}}@media(max-width:740px){.workspace{grid-template-columns:1fr}.stage{grid-row:1}.controls{grid-row:2}.intro{align-items:flex-start;flex-direction:column;gap:8px}.shell{padding:20px 12px 40px}.topbar{padding:13px 14px}.topbar nav a:first-child{display:none}canvas{height:320px}.metrics{grid-template-columns:1fr 1fr}.viewer-foot{font-size:11px}.export-row button{padding:8px 10px}.viewer-head .tabs button{padding:6px 8px}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../"><span>BC</span> BUILT<span style="background:none;border:0;padding:0">BY</span>CAL.</a><nav><a href="../#work">Projects</a><a href="../">Portfolio ↗</a></nav></header>
+<main class="shell"><div class="intro"><div><h1>RailForge<span style="color:var(--mint)">.</span></h1><p>Custom socket rails, interchangeable clips and Gridfinity bases. Configure your actual set and download a print-ready mesh in millimeters.</p></div><div class="status">Local generation · Prototype v0.1</div></div>
+<div class="workspace">
+<aside class="panel controls" aria-label="Rail settings">
+<div class="section"><div class="heading"><h2>Rail design</h2><button id="reset" style="font-size:12px;padding:5px 8px">Reset</button></div><div class="options" id="styleBtns"><button data-value="fixed" class="selected">Fixed posts</button><button data-value="sliding">Sliding clips</button></div><label>Layout</label><div class="options three" id="layoutBtns"><button data-value="single" class="selected">Single row</button><button data-value="dual">Two rows</button><button data-value="inline">Mixed inline</button></div><button id="preset">Load 9 × ⅜ + 9 × ¼ preset</button></div>
+<div class="section"><h2>Socket set</h2><div class="group"><div class="group-title"><span class="dot"></span>Group A</div><div class="form-grid"><div><label for="driveA">Square drive</label><select id="driveA"><option value="6.35">¼″ drive</option><option value="9.525" selected>⅜″ drive</option><option value="12.7">½″ drive</option></select></div><div><label for="countA">Socket count</label><input id="countA" type="number" min="1" max="30" step="1" value="9"></div><div style="grid-column:span 2"><label for="odA">Largest socket body diameter (mm)</label><input id="odA" type="number" min="10" max="65" step=".5" value="22"></div></div></div>
+<div class="group hidden" id="groupB"><div class="group-title"><span class="dot b"></span>Group B</div><div class="form-grid"><div><label for="driveB">Square drive</label><select id="driveB"><option value="6.35" selected>¼″ drive</option><option value="9.525">⅜″ drive</option><option value="12.7">½″ drive</option></select></div><div><label for="countB">Socket count</label><input id="countB" type="number" min="1" max="30" step="1" value="9"></div><div style="grid-column:span 2"><label for="odB">Largest socket body diameter (mm)</label><input id="odB" type="number" min="10" max="65" step=".5" value="16"></div></div></div><small>Measure the widest socket, not the hex bit or fastener size.</small></div>
+<div class="section"><h2>Base &amp; fit</h2><div class="options" id="baseBtns"><button data-value="flat" class="selected">Flat base</button><button data-value="grid">Gridfinity</button></div><div class="form-grid"><div><label for="gap">Socket gap (mm)</label><input id="gap" type="number" min="0.5" max="15" step=".5" value="2"></div><div><label for="margin">End margin (mm)</label><input id="margin" type="number" min="2" max="20" step=".5" value="3"></div><div><label for="thick">Base thickness (mm)</label><input id="thick" type="number" min="2" max="12" step=".5" value="4"></div><div><label for="fit">Post clearance (mm)</label><input id="fit" type="number" min="-.4" max=".8" step=".05" value=".1"></div></div><label class="checkbox"><input id="split" type="checkbox" checked>Split spring posts</label><small>Positive clearance makes posts smaller. Split posts add a flexible retaining shoulder; print a fit test first.</small><details><summary>Advanced dimensions</summary><div class="form-grid"><div><label for="height">Post height (0 = auto)</label><input id="height" type="number" min="0" max="18" step=".5" value="0"></div><div><label for="width">Min. base width (0 = auto)</label><input id="width" type="number" min="0" max="180" step="1" value="0"></div><div id="slideFit" class="hidden"><label for="clipFit">Slide clearance</label><input id="clipFit" type="number" min=".1" max="1" step=".05" value=".3"></div><div><label for="bed">Printer bed (mm)</label><input id="bed" type="number" min="100" max="500" step="1" value="256"></div></div></details></div>
+<div class="section"><h2>Calibrate</h2><button id="coupon">Export drive A fit coupon</button><small>Five posts from loose to tight: +0.30, +0.15, 0, −0.15, −0.30 mm, left to right.</small></div>
+</aside>
+<section class="stage" aria-label="Model and export">
+<div class="panel viewport"><div class="viewer-head"><h2>Model preview</h2><div class="tabs"><button id="orbit" class="selected">3D</button><button id="top">Top</button><button id="explode" class="hidden">Explode</button></div></div><canvas id="canvas" tabindex="0" aria-label="Interactive 3D model of generated socket rail"></canvas><div class="viewer-foot"><span id="viewHint">Drag to rotate · Scroll to zoom</span><button id="resetView">Reset view</button></div></div>
+<div class="panel metrics"><div class="metric"><span>Overall length</span><strong id="mLength">—</strong></div><div class="metric"><span>Overall width</span><strong id="mWidth">—</strong></div><div class="metric"><span>Socket stations</span><strong id="mCount">—</strong></div><div class="metric"><span>Base footprint</span><strong id="mGrid">—</strong></div></div>
+<div id="warnings" class="notice" role="status"></div>
+<div class="panel export"><div class="heading"><h2>Export printable parts</h2><small id="meshStatus">Checking mesh…</small></div><div id="exportParts"></div><div class="exports-extra"><button id="saveRecipe">Save configuration</button><button id="loadRecipe">Load configuration</button><input class="hidden" type="file" accept=".json,application/json" id="recipeFile"></div></div>
+<div class="panel info"><h2>Print &amp; test</h2><ul><li>Prototype in PETG or another appropriately tough material. Verify socket body clearance and peg fit with a small sample.</li><li>Fixed rails export as one solid. Sliding rails export a base and clip batches; test clips on a short track and secure both ends before transport.</li><li>Gridfinity bases use standard 42 mm-pitch tapered feet with an extra 0.1 mm inset on each side. Check fit against your actual baseplate. No magnet holes or stacking lip in this version.</li><li>STL dimensions use millimeters. Bed fit warnings use a square bed; check your slicer and orient parts as needed.</li></ul>Not rated for load-bearing use; physically test retention, especially when cases travel or are inverted.</div>
+</section></div><footer class="footer"><span>© Built By Cal · RailForge v0.1</span><span>Generated entirely on your device · No account or uploads</span></footer></main>
+<script id="geometry">
+"use strict";
+const NOMINAL=[6.35,9.525,12.7], EPS=1e-7, FHEIGHT=4.75;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), rnd=x=>Math.round(x*1e6)/1e6;
+const vec=(x,y,z)=>[rnd(x),rnd(y),rnd(z)], cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]], sub=(a,b)=>a.map((x,i)=>x-b[i]), dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+class Mesh{
+ constructor(name,color){this.name=name;this.color=color;this.tris=[]}
+ tri(a,b,c){let n=cross(sub(b,a),sub(c,a));if(dot(n,n)>EPS*EPS)this.tris.push([a,b,c]);else throw Error("Degenerate triangle in "+this.name)}
+ quad(a,b,c,d){this.tri(a,b,c);this.tri(a,c,d)}
+ fan(poly){for(let i=1;i<poly.length-1;i++)this.tri(poly[0],poly[i],poly[i+1])}
+ finish(){
+  const key=v=>v.map(x=>Math.round(x*1e5)).join(","), edges=new Map(), adj=Array.from({length:this.tris.length},()=>[]);
+  this.tris.forEach((t,i)=>{for(let e=0;e<3;e++){let a=key(t[e]),b=key(t[(e+1)%3]),k=a<b?a+"|"+b:b+"|"+a;let arr=edges.get(k)||[];arr.push([i,a<b?1:-1]);edges.set(k,arr)}});
+  for(const [k,v] of edges){if(v.length!==2)throw Error(this.name+": open/non-manifold edge ("+v.length+") "+k);const [[a,d],[b,e]]=v;adj[a].push([b,d===e]);adj[b].push([a,d===e])}
+  let visited=new Int8Array(this.tris.length), components=0,vol=0;
+  for(let i=0;i<this.tris.length;i++){if(visited[i])continue;components++;visited[i]=1;let stk=[i],group=[];while(stk.length){let a=stk.pop();group.push(a);for(let [b,flip] of adj[a]){let expected=flip?-visited[a]:visited[a];if(!visited[b]){visited[b]=expected;stk.push(b)}else if(visited[b]!==expected)throw Error("Inconsistent mesh orientation")}}let volume=0;for(let j of group){let t=this.tris[j];if(visited[j]<0){[t[1],t[2]]=[t[2],t[1]]}volume+=dot(t[0],cross(t[1],t[2]))/6}if(volume<0){for(let j of group){let t=this.tris[j];[t[1],t[2]]=[t[2],t[1]]}volume=-volume}if(volume<EPS)throw Error("Zero mesh volume");vol+=volume}
+  this.components=components;this.volume=vol;return this;
+ }
+ transformed(dx=0,dy=0,dz=0){let m=new Mesh(this.name,this.color);m.tris=this.tris.map(t=>t.map(v=>vec(v[0]+dx,v[1]+dy,v[2]+dz)));m.volume=this.volume;m.components=this.components;return m}
+}
+function rect(x0,y0,x1,y1,z){return [vec(x0,y0,z),vec(x1,y0,z),vec(x1,y1,z),vec(x0,y1,z)]}
+function centerRect(cx,cy,w,h,z){return rect(cx-w/2,cy-h/2,cx+w/2,cy+h/2,z)}
+function connect(m,a,b){if(a.length!==b.length)throw Error("Loop size mismatch");for(let i=0;i<a.length;i++){let j=(i+1)%a.length;m.quad(a[i],a[j],b[j],b[i])}}
+function cap(m,loop){m.fan(loop)}
+function ring(m,outer,groups,extras=[[],[],[],[]]){for(let i=0;i<4;i++){let g=groups[i];for(let j=0;j<g.length-1;j++)m.tri(outer[i],g[j],g[j+1]);let k=(i+1)%4,poly=[outer[i],outer[k],groups[k][0],...extras[i].slice().reverse(),g[g.length-1]];m.fan(poly)}}
+function roundedGroups(cx,cy,size,r,z){let half=size/2;return [[cx-half+r,cy-half+r,180],[cx+half-r,cy-half+r,270],[cx+half-r,cy+half-r,0],[cx-half+r,cy+half-r,90]].map(([x,y,start])=>Array.from({length:5},(_,i)=>{let a=(start+i*22.5)*Math.PI/180;return vec(x+r*Math.cos(a),y+r*Math.sin(a),z)}))}
+function foot(m,cx,cy,outer){let g0=roundedGroups(cx,cy,35.4,.7,0),g1=roundedGroups(cx,cy,37.0,1.5,.8),g2=roundedGroups(cx,cy,37.0,1.5,2.6),g3=roundedGroups(cx,cy,41.3,3.65,4.75);ring(m,outer,g3);let loops=[g0,g1,g2,g3].map(g=>g.flat());for(let i=0;i<3;i++)connect(m,loops[i],loops[i+1]);cap(m,loops[0])}
+function sideStrip(m,top,bottom){const poly=[...top,...bottom.slice().reverse()];let mid=vec(...poly.reduce((a,v)=>a.map((x,i)=>x+v[i]),[0,0,0]).map(x=>x/poly.length));for(let i=0;i<poly.length;i++)m.tri(mid,poly[i],poly[(i+1)%poly.length])}
+function peg(m,outer,cx,cy,z,drive,fit,height,split){const w=drive-fit,h=height||({6.35:6,9.525:8,12.7:10}[drive]||8),ch=Math.min(.6,w*.08,h*.18);if(w<4||h<3)throw Error("Post height must be 0 (auto) or at least 3 mm");let root=centerRect(cx,cy,w,w,z);
+ if(!split){ring(m,outer,root.map(v=>[v]));let shoulder=centerRect(cx,cy,w,w,z+h-ch),tip=centerRect(cx,cy,w-2*ch,w-2*ch,z+h);connect(m,root,shoulder);connect(m,shoulder,tip);cap(m,tip);return}
+ const slot=Math.min(1.2,w*.20),floorH=Math.min(h*.45,Math.max(1.5,h*.28)),profile=(zz)=>{let rr=centerRect(cx,cy,w,w,zz),ex=[[vec(cx-slot/2,cy-w/2,zz),vec(cx+slot/2,cy-w/2,zz)],[],[vec(cx+slot/2,cy+w/2,zz),vec(cx-slot/2,cy+w/2,zz)],[]];return {rr,ex,loop:rr.flatMap((v,i)=>[v,...ex[i]])}};
+ let low=profile(z),floor=profile(z+floorH);ring(m,outer,low.rr.map(v=>[v]),low.ex);connect(m,low.loop,floor.loop);
+ let fz=z+floorH;let floorSlot=rect(cx-slot/2,cy-w/2,cx+slot/2,cy+w/2,fz);cap(m,floorSlot);
+ const swell=.18;
+ for(let side of [-1,1]){let rootL=side<0?cx-w/2:cx+slot/2,rootR=side<0?cx-slot/2:cx+w/2;
+ let a=rect(rootL,cy-w/2,rootR,cy+w/2,fz);
+ let b=rect(rootL-(side<0?swell:0),cy-w/2,rootR+(side>0?swell:0),cy+w/2,z+h-ch);
+ let c=rect(rootL+(side<0?ch:0),cy-w/2+ch,rootR-(side>0?ch:0),cy+w/2-ch,z+h);
+ connect(m,a,b);connect(m,b,c);cap(m,c)}
+}
+function bounds(mesh){const lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];mesh.tris.forEach(t=>t.forEach(v=>v.forEach((x,i)=>{lo[i]=Math.min(lo[i],x);hi[i]=Math.max(hi[i],x)})));return {lo,hi,size:hi.map((x,i)=>x-lo[i])}}
+function divs(centers,min,max){return [min,...centers.slice(1).map((v,i)=>(centers[i]+v)/2),max]}
+function makePlate(name,L,W,base,thick,xs,ys,topTile){
+ const m=new Mesh(name,"#667c92"),gx=base==="grid"?Math.round((L+.5)/42):0,gy=base==="grid"?Math.round((W+.5)/42):0,bz=base==="grid"?FHEIGHT:0,tz=bz+thick;
+ for(let j=0;j<ys.length-1;j++)for(let i=0;i<xs.length-1;i++)topTile(m,rect(xs[i],ys[j],xs[i+1],ys[j+1],tz),i,j,tz);
+ let bx=base==="grid"?Array.from({length:gx+1},(_,i)=>i===0?-L/2:i===gx?L/2:(i-gx/2)*42):[-L/2,L/2];
+ let by=base==="grid"?Array.from({length:gy+1},(_,i)=>i===0?-W/2:i===gy?W/2:(i-gy/2)*42):[-W/2,W/2];
+ if(base==="grid"){for(let j=0;j<gy;j++)for(let i=0;i<gx;i++)foot(m,(i-(gx-1)/2)*42,(j-(gy-1)/2)*42,rect(bx[i],by[j],bx[i+1],by[j+1],bz))}
+ else cap(m,rect(-L/2,-W/2,L/2,W/2,0));
+ const mapX=(arr,y,z)=>arr.map(x=>vec(x,y,z));const mapY=(arr,x,z)=>arr.map(y=>vec(x,y,z));
+ sideStrip(m,mapX(xs,-W/2,tz),mapX(bx,-W/2,bz));sideStrip(m,mapX(xs,W/2,tz),mapX(bx,W/2,bz));sideStrip(m,mapY(ys,-L/2,tz),mapY(by,-L/2,bz));sideStrip(m,mapY(ys,L/2,tz),mapY(by,L/2,bz));return m.finish()
+}
+function normParams(p){
+ if(!["fixed","sliding"].includes(p.style)||!["single","dual","inline"].includes(p.layout)||!["flat","grid"].includes(p.base))throw Error("Invalid rail configuration");
+ let n=(x,a,b)=>{x=Number(x);if(!Number.isFinite(x)||x<a||x>b)throw Error("A dimension is outside its allowed range.");return x};
+ let group=g=>{let drive=Number(g.drive);if(!NOMINAL.includes(drive))throw Error("Invalid drive size");let count=n(g.count,1,30);if(!Number.isInteger(count))throw Error("Count must be a whole number");return {drive,count,od:n(g.od,10,65)}};
+ return {style:p.style,layout:p.layout,base:p.base,a:group(p.a),b:group(p.b),gap:n(p.gap,.5,15),margin:n(p.margin,2,20),thick:n(p.thick,2,12),fit:n(p.fit,-.4,.8),split:!!p.split,height:n(p.height,0,18),width:n(p.width,0,180),clipFit:n(p.clipFit,.1,1),bed:n(p.bed,100,500)};
+}
+function buildLayout(p){
+ let group=(g,color)=>Array.from({length:g.count},()=>({...g,color}));
+ let a=group(p.a,0),b=group(p.b,1),rows=p.layout==="single"?[a]:p.layout==="dual"?[a,b]:[[...a,...b]];
+ let maxOD=Math.max(...rows.flat().map(g=>g.od)),maxDrive=Math.max(...rows.flat().map(g=>g.drive)),n=Math.max(...rows.map(r=>r.length)),clipL=g=>Math.max(14,g.drive+4.5), maxClip=Math.max(...rows.flat().map(clipL)),pitch=Math.max(maxOD+p.gap,p.style==="sliding"?maxClip+p.gap:0,maxDrive+3);
+ let xcent=Array.from({length:n},(_,i)=>(i-(n-1)/2)*pitch),ypitch=Math.max(maxOD+p.gap,p.style==="sliding"?22:0),ycent=rows.map((_,i)=>(i-(rows.length-1)/2)*ypitch);
+ let L=(n-1)*pitch+Math.max(maxOD,maxDrive+4,p.style==="sliding"?maxClip:0)+p.margin*2+(p.style==="sliding"?16:0);
+ let minW=(rows.length-1)*ypitch+Math.max(maxDrive+6,p.style==="sliding"?22:14),W=Math.max(minW,p.width||0);
+ if(p.base==="grid"){L=42*Math.ceil((L+.5)/42)-.5;W=42*Math.ceil((Math.max(W,(rows.length-1)*ypitch+maxOD)+.5)/42)-.5}
+ return {rows,L:rnd(L),W:rnd(W),xcent,ycent,pitch,ypitch,maxOD,clipL}
+}
+function railTrack(m,outer,cx,cy,L,z){let root=centerRect(cx,cy,L,8,z);ring(m,outer,root.map(v=>[v]));let low=centerRect(cx,cy,L,8,z+2),top=centerRect(cx,cy,L,12,z+4);connect(m,root,low);connect(m,low,top);cap(m,top)}
+// A simple ear clipper for non-self-intersecting concave cross sections.
+function triangulate2D(poly){let area=poly.reduce((s,p,i)=>{let q=poly[(i+1)%poly.length];return s+p[0]*q[1]-q[0]*p[1]},0),idx=Array.from({length:poly.length},(_,i)=>i);if(area<0)idx.reverse();const orient=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);let out=[],guard=0;
+ while(idx.length>3){let cut=false;for(let i=0;i<idx.length;i++){let a=idx[(i+idx.length-1)%idx.length],b=idx[i],c=idx[(i+1)%idx.length];if(orient(poly[a],poly[b],poly[c])<=EPS)continue;let inside=idx.some(k=>k!==a&&k!==b&&k!==c&&orient(poly[a],poly[b],poly[k])>=-EPS&&orient(poly[b],poly[c],poly[k])>=-EPS&&orient(poly[c],poly[a],poly[k])>=-EPS);if(inside)continue;out.push([a,b,c]);idx.splice(i,1);cut=true;break}if(!cut||++guard>1000)throw Error("Cannot triangulate clip cross-section")}
+ out.push(idx);return out
+}
+function clip(drive,fit,height,split,slideClear,stop=false){
+ let len=stop?6:Math.max(14,drive+4.5),w=20,clear=slideClear/2,top=7.2,groove=4.35,lipZ=1.85,grooveShoulder=3.85;
+ // underside open, dovetail cavity widens above the narrow mouth;
+ // asymmetric chamfer/roof clearance is deliberate.
+ let section=[[-w/2,0],[-4-clear,0],[-4-clear,lipZ],[-6-clear,grooveShoulder],[-6-clear,groove], [6+clear,groove],[6+clear,grooveShoulder],[4+clear,lipZ],[4+clear,0],[w/2,0],[w/2,top],[-w/2,top]];
+ const m=new Mesh(stop?"End stop":drive+" mm sliding clip",stop?"#858b96":"#75e6c3");
+ let a=section.map(([y,z])=>vec(-len/2,y,z)),b=section.map(([y,z])=>vec(len/2,y,z));
+ for(let t of triangulate2D(section)){m.tri(...t.map(i=>a[i]));m.tri(...t.map(i=>b[i]))}
+ for(let i=0;i<section.length;i++){let j=(i+1)%section.length;if(i===section.length-2)continue;m.quad(a[i],a[j],b[j],b[i])}
+ let outer=rect(-len/2,-w/2,len/2,w/2,top);
+ if(stop)cap(m,outer);else peg(m,outer,0,0,top,drive,fit,height,split);
+ return m.finish()
+}
+function generate(raw){
+ const p=normParams(raw),d=buildLayout(p),{L,W,xcent,ycent,rows}=d;
+ if(p.height>0&&p.height<3)throw Error("Post height must be 0 (auto) or at least 3 mm");
+ if(d.rows.some(r=>r.some(g=>g.od<g.drive+1)))throw Error("Socket diameter must exceed drive square.");
+ let ys=divs(ycent,-W/2,W/2),xs=p.style==="fixed"?divs(xcent,-L/2,L/2):[-L/2,L/2];
+ let base=makePlate(p.style==="fixed"?"Fixed socket rail":"Sliding rail base",L,W,p.base,p.thick,xs,ys,(m,o,i,j,z)=>{
+ if(p.style==="sliding")railTrack(m,o,0,ycent[j],L-2,z);else{let g=rows[j][i];if(g)peg(m,o,xcent[i],ycent[j],z,g.drive,p.fit,p.height,p.split);else cap(m,o)}
+ });
+ let parts=[{name:base.name,mesh:base,qty:1,kind:"base"}],preview=[base],clips=[];
+ if(p.style==="sliding"){
+   const top=p.thick+(p.base==="grid"?FHEIGHT:0);const counts=new Map();
+   rows.forEach((row,j)=>row.forEach((g,i)=>{let k=g.drive;if(!counts.has(k))counts.set(k,{mesh:clip(k,p.fit,p.height,p.split,p.clipFit),qty:0});let item=counts.get(k);item.qty++;let inst=item.mesh.transformed(xcent[i],ycent[j],top+.15);inst.color=g.color?"#f5ad53":"#75e6c3";preview.push(inst);clips.push(inst)}));
+   for(let [k,item] of counts){let mesh=item.mesh;parts.push({name:driveName(k)+" sliding clip",mesh,qty:item.qty,kind:"clip"})}
+   let stop=clip(6.35,p.fit,p.height,false,.1,true);parts.push({name:"Friction end stop",mesh:stop,qty:rows.length*2,kind:"stop"});
+   for(let y of ycent)for(let x of [-L/2+4,L/2-4]){let inst=stop.transformed(x,y,top+.15);preview.push(inst);clips.push(inst)}
+ }
+ return {p,d,parts,preview,clips,L,W,volume:parts.reduce((s,p)=>s+p.mesh.volume*p.qty,0),size:bounds(base).size,totalCount:rows.flat().length}
+}
+function driveName(d){return d===6.35?'1-4 inch':d===9.525?'3-8 inch':'1-2 inch'}
+function coupon(raw){let p=normParams(raw),values=[.30,.15,0,-.15,-.30],pitch=Math.max(p.a.od+2,16),cx=values.map((_,i)=>(i-2)*pitch),L=5*pitch+2,W=Math.max(p.a.drive+8,18),xs=divs(cx,-L/2,L/2);return makePlate("Fit coupon",L,W,"flat",3,xs,[-W/2,W/2],(m,o,i,j,z)=>peg(m,o,cx[i],0,z,p.a.drive,values[i],p.height,p.split))}
+function binarySTL(mesh){const buffer=new ArrayBuffer(84+mesh.tris.length*50),v=new DataView(buffer),label=new TextEncoder().encode("RailForge | Built By Cal | millimeters");new Uint8Array(buffer).set(label);v.setUint32(80,mesh.tris.length,true);let o=84;for(let t of mesh.tris){let n=cross(sub(t[1],t[0]),sub(t[2],t[0])),l=Math.hypot(...n);for(let x of [...n.map(x=>x/l),...t.flat()]){v.setFloat32(o,x,true);o+=4}v.setUint16(o,0,true);o+=2}return buffer}
+if(typeof module!=="undefined")module.exports={generate,coupon,binarySTL,bounds,Mesh};
+</script>
+<script id="ui">
+"use strict";
+const $=id=>document.getElementById(id),canvas=$("canvas"),ctx=canvas.getContext("2d");
+let style="fixed",layout="single",base="flat",model=null,viewMode="3d",exploded=false,angle=-.45,tilt=.92,zoom=1,drag=null;
+const defaultConfig={style:"fixed",layout:"single",base:"flat",a:{drive:9.525,count:9,od:22},b:{drive:6.35,count:9,od:16},gap:2,margin:3,thick:4,fit:.1,split:true,height:0,width:0,clipFit:.3,bed:256};
+function read(){return {style,layout,base,a:{drive:+$("driveA").value,count:+$("countA").value,od:+$("odA").value},b:{drive:+$("driveB").value,count:+$("countB").value,od:+$("odB").value},...Object.fromEntries(["gap","margin","thick","fit","height","width","clipFit","bed"].map(id=>[id,+$(id).value])),split:$("split").checked}}
+function apply(p){p=normParams(p);style=p.style;layout=p.layout;base=p.base;for(let c of ["A","B"]){let g=p[c.toLowerCase()];$("drive"+c).value=g.drive;$("count"+c).value=g.count;$("od"+c).value=g.od}for(let id of ["gap","margin","thick","fit","height","width","clipFit","bed"])$(id).value=p[id];$("split").checked=p.split;syncButtons();update()}
+function syncButtons(){for(let [id,x] of [["styleBtns",style],["layoutBtns",layout],["baseBtns",base]])for(let btn of $(id).querySelectorAll("button")){btn.classList.toggle("selected",btn.dataset.value===x);btn.setAttribute("aria-pressed",btn.dataset.value===x)}$("groupB").classList.toggle("hidden",layout==="single");$("slideFit").classList.toggle("hidden",style!=="sliding");$("explode").classList.toggle("hidden",style!=="sliding")}
+for(let [id,set] of [["styleBtns",v=>style=v],["layoutBtns",v=>layout=v],["baseBtns",v=>base=v]])$(id).addEventListener("click",e=>{if(e.target.dataset.value){set(e.target.dataset.value);exploded=false;syncButtons();update()}});
+let pending;for(let el of document.querySelectorAll("input[type=number],select,input[type=checkbox]"))el.addEventListener("input",()=>{clearTimeout(pending);pending=setTimeout(update,80)});
+$("reset").onclick=()=>{apply(defaultConfig);resetView()};$("preset").onclick=()=>{apply({...read(),layout:"dual",a:defaultConfig.a,b:defaultConfig.b});resetView()};
+function fmt(x){return x.toFixed(1).replace(/\.0$/,"")}
+function update(){try{
+ model=generate(read());let {p,d}=model;$("mLength").textContent=fmt(model.L)+" mm";$("mWidth").textContent=fmt(model.W)+" mm";$("mCount").textContent=model.totalCount;$("mGrid").textContent=p.base==="grid"?Math.round((model.L+.5)/42)+" × "+Math.round((model.W+.5)/42):"Flat";
+ let warn=[];if(model.L>p.bed||model.W>p.bed)warn.push("Base exceeds the "+p.bed+" mm bed at this orientation; reduce count/spacing or print multiple shorter rails.");if(p.style==="sliding")warn.push("Sliding clips and friction end stops are experimental. Test clip travel and add a secure mechanical stop for transport.");if(p.split)warn.push("Split posts are a fit-test prototype; retention depends on filament and socket tolerances.");if(p.base==="grid")warn.push("Gridfinity feet follow the nominal standard profile; verify your baseplate fit.");
+ $("warnings").textContent=warn.join(" ");$("meshStatus").textContent="Closed mesh · "+model.parts.length+" part type"+(model.parts.length===1?"":"s");$("meshStatus").classList.remove("error");
+ $("exportParts").replaceChildren(...model.parts.map(part=>{let row=document.createElement("div");row.className="export-row";let label=document.createElement("div"),name=document.createElement("strong"),desc=document.createElement("small");name.textContent=part.name;let sz=bounds(part.mesh).size;desc.textContent=(part.qty>1?"Print "+part.qty+" copies · ":"")+sz.map(fmt).join(" × ")+" mm";label.append(name,desc);let button=document.createElement("button");button.className=part.kind==="base"?"primary":"";button.textContent="Download STL";button.onclick=()=>downloadSTL(part.mesh,slug(part.name)+"-"+(part.qty>1?"qty"+part.qty+"-":"")+slug(p.base)+".stl");row.append(label,button);return row}));$("coupon").disabled=false;$("saveRecipe").disabled=false;draw()
+ }catch(e){model=null;$("warnings").textContent=e.message;$("meshStatus").textContent="Invalid geometry";$("meshStatus").classList.add("error");$("exportParts").replaceChildren();for(let id of ["mLength","mWidth","mCount","mGrid"])$(id).textContent="—";$("coupon").disabled=true;$("saveRecipe").disabled=true;draw()}
+}
+function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function download(blob,name){let link=document.createElement("a"),url=URL.createObjectURL(blob);link.href=url;link.download=name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function downloadSTL(mesh,name){download(new Blob([binarySTL(mesh)],{type:"model/stl"}),name)}
+$("coupon").onclick=()=>{try{downloadSTL(coupon(read()),"railforge-"+slug(driveName(read().a.drive))+"-fit-coupon.stl")}catch(e){$("warnings").textContent=e.message}};
+$("saveRecipe").onclick=()=>download(new Blob([JSON.stringify({schema:"railforge.v1",...read()},null,2)],{type:"application/json"}),"railforge-config.json");
+$("loadRecipe").onclick=()=>$("recipeFile").click();$("recipeFile").onchange=async e=>{try{let file=e.target.files[0];if(!file)return;let data=JSON.parse(await file.text());if(data.schema!=="railforge.v1")throw Error("Unsupported configuration file.");apply(data);resetView()}catch(err){$("warnings").textContent="Cannot load configuration: "+err.message}finally{$("recipeFile").value=""}};
+function resetView(){angle=-.45;tilt=.92;zoom=1;viewMode="3d";exploded=false;viewButtons();draw()}
+function viewButtons(){$("orbit").classList.toggle("selected",viewMode==="3d");$("top").classList.toggle("selected",viewMode==="top");$("explode").classList.toggle("selected",exploded);$("viewHint").textContent=viewMode==="3d"?"Drag to rotate · Scroll to zoom":"Top view · Scroll to zoom"}
+$("orbit").onclick=()=>{viewMode="3d";viewButtons();draw()};$("top").onclick=()=>{viewMode="top";viewButtons();draw()};$("explode").onclick=()=>{exploded=!exploded;viewButtons();draw()};$("resetView").onclick=resetView;
+function rgba(hex,k){let a=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));return "rgb("+a.map(v=>Math.round(clamp(v*k,0,255))).join(",")+")"}
+function draw(){
+ let rect=canvas.getBoundingClientRect(),dpr=Math.min(2,window.devicePixelRatio||1),w=rect.width,h=rect.height;if(!w||!h)return;canvas.width=w*dpr;canvas.height=h*dpr;ctx.scale(dpr,dpr);ctx.fillStyle="#0d1620";ctx.fillRect(0,0,w,h);ctx.fillStyle="#243344";for(let x=12;x<w;x+=24)for(let y=12;y<h;y+=24)ctx.fillRect(x,y,1,1);
+ if(!model){ctx.fillStyle="#98aabb";ctx.font="14px system-ui";ctx.textAlign="center";ctx.fillText("Adjust the rail settings to preview a model.",w/2,h/2);return}
+ let meshes=model.preview.map((m,i)=>i&&exploded?m.transformed(0,0,15+((i%3)*2)):m);
+ let a=viewMode==="top"?0:angle,t=viewMode==="top"?0:tilt,co=Math.cos(a),si=Math.sin(a),ct=Math.cos(t),st=Math.sin(t);
+ const rot=v=>{let x=v[0],y=v[1],z=v[2];let xx=x*co-y*si,yy=x*si+y*co;return [xx,yy*ct-z*st,yy*st+z*ct]};
+ let transformed=[];let lo=[Infinity,Infinity],hi=[-Infinity,-Infinity];
+ for(let m of meshes)for(let tri of m.tris){let v=tri.map(rot);v.forEach(x=>{for(let i=0;i<2;i++){lo[i]=Math.min(lo[i],x[i]);hi[i]=Math.max(hi[i],x[i])}});let normal=cross(sub(v[1],v[0]),sub(v[2],v[0])),len=Math.hypot(...normal);if(normal[2]<-1e-7)continue;let light=clamp(.60+.45*(normal[2]*.75-normal[1]*.5+normal[0]*.25)/len,.4,1.2);transformed.push({v,depth:v.reduce((s,q)=>s+q[2],0)/3,color:rgba(m.color,light)})}
+ let scale=zoom*Math.min((w-60)/Math.max(1,hi[0]-lo[0]),(h-70)/Math.max(1,hi[1]-lo[1])),ox=w/2-scale*(hi[0]+lo[0])/2,oy=h/2-scale*(hi[1]+lo[1])/2;
+ transformed.sort((a,b)=>a.depth-b.depth);for(let tri of transformed){ctx.beginPath();tri.v.forEach((v,i)=>i?ctx.lineTo(ox+v[0]*scale,oy+v[1]*scale):ctx.moveTo(ox+v[0]*scale,oy+v[1]*scale));ctx.closePath();ctx.fillStyle=tri.color;ctx.fill();ctx.strokeStyle=tri.color;ctx.lineWidth=.6;ctx.stroke()}
+ ctx.fillStyle="#8ca3b6";ctx.font="11px system-ui";ctx.textAlign="left";ctx.fillText("X  "+fmt(model.L)+" mm   ·   Y  "+fmt(model.W)+" mm",12,h-15);
+}
+canvas.addEventListener("pointerdown",e=>{if(viewMode!=="3d")return;drag={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener("pointermove",e=>{if(!drag)return;angle+=(e.clientX-drag.x)*.009;tilt=clamp(tilt+(e.clientY-drag.y)*.009,.12,1.52);drag={x:e.clientX,y:e.clientY};draw()});for(let ev of ["pointerup","pointercancel"])canvas.addEventListener(ev,()=>drag=null);
+canvas.addEventListener("wheel",e=>{e.preventDefault();zoom=clamp(zoom*Math.exp(-e.deltaY*.001),.5,3);draw()},{passive:false});canvas.addEventListener("keydown",e=>{if(["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key)){e.preventDefault();viewMode="3d";angle+=(e.key==="ArrowLeft"?-.1:e.key==="ArrowRight"?.1:0);tilt=clamp(tilt+(e.key==="ArrowUp"?-.1:e.key==="ArrowDown"?.1:0),.12,1.52);viewButtons();draw()}});
+new ResizeObserver(draw).observe(canvas);apply(defaultConfig);
+</script>
+</body></html>
